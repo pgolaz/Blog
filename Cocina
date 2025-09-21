@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cocinar desde pequeños</title>
+<style>
+
+body {
+  font-family: 'Georgia', 'Garamond', serif;
+  
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  color: #444;
+}
+
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spinny-boi {
+  animation: spin 2s infinite linear;
+  display: block;
+  font-size: 50px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+
+header.presentacion {
+  text-align: center;
+  padding: 20px;
+  background: #ffccf2;
+  border-bottom: 4px solid #ff99d6;
+}
+
+header h1, header h2 {
+  font-style: italic;
+  color: #ff3399;
+  margin: 10px 0;
+}
+
+header p {
+  color: #0066cc;
+  margin: 5px 0 15px;
+}
+
+
+button {
+  background: #ff99cc;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff66b2;
+}
+
+
+.contenido {
+  padding: 20px;
+  background: #fffafc;
+  border-radius: 20px;
+  margin: 20px;
+  box-shadow: 0 0 15px rgba(255, 182, 193, 0.5);
+}
+
+ul, ol {
+  padding-left: 20px;
+}
+
+
+.imagenes {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.imagenes img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(255, 105, 180, 0.6);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #e6f7ff;
+  border-top: 4px solid #99e6ff;
+  color: #ff3399;
+}
+</style>
+</head>
+<body>
+
+
+<div class="spinny-boi">🍪</div>
+
+<!-- Blog Principal -->
+<div id="blog-principal">
+  <header class="presentacion">
+    <h1>✨ Cocinar desde pequeños ✨</h1>
+    <p>Blog by Pau💕</p>
+    <button onclick="mostrarGalletitas()">Ir a la receta de galletitas 🍪</button>
+  </header>
+
+  <main class="contenido">
+    <article>
+      <h2>¿Por qué cocinar desde pequeños es importante?</h2>
+      <ul>
+        <li>El uso de los otros sentidos: para alguien que titubea a la hora de comer, probar alimentos desconocidos puede parecer todo un reto. Puede ayudar a su hijo a explorar alimentos nuevos cuando cocina usando otros sentidos, además del gusto. Trabajar la masa, enjuagar las verduras y deshojar y trozar la lechuga implica tocar los alimentos y sentirse cómodos con la textura.</li>
+        <li>Aprender nuevas cosas en la cocina: se pueden enseñar muchas cosas mientras se cocina. De hecho, cuando se sigue una receta con los niños, es lógico descubrir naturalmente conceptos matemáticos, como cálculos, mediciones y fracciones. Explicar cómo cambian los alimentos al estar expuestos al calor o cómo determinados alimentos pueden ayudar a que nuestro cuerpo esté sano significa una maravillosa lección de ciencias. Al cocinar con su hijo, puede practicar nuevas palabras mientras describe el aspecto, la textura y el sabor de los alimentos. Seguir una receta de principio a fin ayuda a fomentar habilidades que permiten planificar y completar proyectos.  </li>
+        <li>La seguridad, ante todo: enseñe a sus hijos la importancia de la seguridad en la cocina mostrándoles cómo tomar de forma correcta los utensilios de cocina, usar manoplas para protegerse las manos del calor, y encender y apagar los electrodomésticos de un modo seguro. Siempre supervise a los niños cuando cocinan para asegurarse de que realicen tareas seguras y adecuadas para su edad. La mejor manera de cocinar sin peligro es conocer las habilidades de su hijo y su etapa del desarrollo. </li>
+        <li>Pida opiniones o sugerencias: los niños se sienten más incluidos a la hora de comer cuando se les pide que participen en la preparación de la comida. Colabore con sus hijos para seleccionar recetas para el plato principal o los acompañamientos. Permítales que ayuden a hacer la lista de compras y a encontrar comestibles en la tienda o en el supermercado. Cuando cocinen juntos, permita que los niños den su opinión sobre los alimentos que está preparando. Juntos pueden decidir qué ingredientes deben agregar para mejorar el sabor. Conversen sobre la manera en que las personas disfrutan los diferentes sabores y compartan sus preferencias. Permitir que los niños se "encarguen" de los detalles, por ejemplo, cómo poner la mesa, los ayudará a sentirse importantes a la hora de comer.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    <p>¡A cocinar! 🍽 (Fuente: healthychildren.org)</p>
+  </footer>
+</div>
+
+<!-- Blog Receta de Galletitas -->
+<div id="blog-galletitas" style="display:none;">
+  <header class="presentacion">
+    <h1>🍪 Receta de Galletitas 🍪</h1>
+    <button onclick="mostrarPrincipal()">Volver al blog principal</button>
+  </header>
+
+  <main class="contenido">
+    <article>
+      <h2>Ingredientes</h2>
+      <ul>
+        <li>200 g de manteca</li>
+        <li>150 g de azúcar</li>
+        <li>1 huevo</li>
+        <li>300 g de harina</li>
+        <li>1 cdita de esencia de vainilla</li>
+        <li>Chips de chocolate</li>
+      </ul>
+
+      <h2>Pasos</h2>
+<ol>
+  <li>
+    Batir la manteca con el azúcar hasta que quede cremoso.
+    <br>
+    <img src="https://recetasdecocina.elmundo.es/wp-content/uploads/2015/09/masa-de-galletas-cookies.jpg
+">
+  </li>
+  <li>
+    Agregar el huevo y la esencia de vainilla y mezclar bien.
+    <br>
+    <img src="https://recetasdecocina.elmundo.es/wp-content/uploads/2015/09/como-hacer-cookies.jpg" alt="Mezclando huevo y vainilla" class="paso-img">
+  </li>
+  <li>
+    Incorporar la harina de a poco hasta formar la masa, junto con los chips.
+    <br>
+    <img src="https://recetasdecocina.elmundo.es/wp-content/uploads/2015/09/galletas-de-pepitas-de-chocolate.jpg">
+  </li>
+  <li>
+    Armar bolitas en una placa enmantecada.
+    <br>
+    <img src="https://recetasdecocina.elmundo.es/wp-content/uploads/2015/09/hacer-masa-de-cookies.jpg">
+  </li>
+  <li>
+    Hornear a 180°C por 10-12 min.
+    <br>
+    
+  </li>
+</ol>
+    </article>
+
+    <section class="imagenes">
+      <h3>Así pueden quedar tus galletitas ✨</h3>
+      <img src="https://recetasdecocina.elmundo.es/wp-content/uploads/2015/09/cookies-receta.jpg">
+    </section>
+  </main>
+
+  <footer>
+    <p>¡A disfrutar! 💕</p>
+  </footer>
+</div>
+
+<!-- Script para cambiar entre blogs -->
+<script>
+  function mostrarGalletitas() {
+    document.getElementById('blog-principal').style.display = 'none';
+    document.getElementById('blog-galletitas').style.display = 'block';
+  }
+  function mostrarPrincipal() {
+    document.getElementById('blog-principal').style.display = 'block';
+    document.getElementById('blog-galletitas').style.display = 'none';
+  }
+</script>
+
+</body>
+</html>
